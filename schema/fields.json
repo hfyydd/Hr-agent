@@ -1,0 +1,39 @@
+{
+  "basic": {
+    "A0101": {"name": "姓名", "type": "string", "description": "人员的姓名"},
+    "A0104A": {"name": "性别", "type": "string", "description": "性别，如：男、女"},
+    "A0107": {"name": "出生年月", "type": "string", "format": "YYYYMM", "description": "出生日期，如：198203"},
+    "AGE": {"name": "年龄", "type": "number", "description": "实际年龄"},
+    "A0117A": {"name": "民族", "type": "string", "description": "民族，如：汉族、满族"},
+    "A0111A": {"name": "籍贯", "type": "string", "description": "籍贯，如：山东临邑"},
+    "A0114A": {"name": "出生地", "type": "string", "description": "出生地，如：辽宁大连"},
+    "A0128B": {"name": "健康状况", "type": "string", "description": "健康状况，如：健康"}
+  },
+  "education": {
+    "QRZXL": {"name": "全日制学历", "type": "string", "description": "全日制教育学历，如：博士、硕士、大学、大专、中专"},
+    "QRZXW": {"name": "全日制学位", "type": "string", "description": "全日制教育学位，如：博士学位、硕士学位、学士学位"},
+    "QRZXLXX": {"name": "全日制毕业院校", "type": "string", "description": "全日制教育毕业院校"},
+    "ZZXL": {"name": "在职学历", "type": "string", "description": "在职教育学历"},
+    "ZZXW": {"name": "在职学位", "type": "string", "description": "在职教育学位"},
+    "ZZXLXX": {"name": "在职毕业院校", "type": "string", "description": "在职教育毕业院校"}
+  },
+  "work": {
+    "A0134": {"name": "参加工作时间", "type": "string", "format": "YYYYMM", "description": "参加工作的时间，如：200007"},
+    "A0140": {"name": "入党时间", "type": "string", "description": "入党的时间"},
+    "A0187A": {"name": "专长", "type": "string", "description": "专长特长描述"},
+    "A0192A": {"name": "现任职务", "type": "string", "description": "当前的职位职务名称"},
+    "A0195A": {"name": "所在单位", "type": "string", "description": "工作所在的具体科室/部门"},
+    "A01K01": {"name": "职级", "type": "string", "description": "职级，如：高级专员、二级经理等"}
+  },
+  "family": {
+    "A14Z101": {"name": "奖惩情况", "type": "string", "description": "奖惩情况的历史记录"},
+    "A15Z101": {"name": "年度考核", "type": "string", "description": "历年的年度考核结果，如：2022年年度考核称职"}
+  },
+  "A36": {
+    "A3601": {"name": "家属姓名", "type": "string", "description": "家庭成员的姓名"},
+    "A3604A": {"name": "家属关系", "type": "string", "description": "与本人的关系，如：妻子、丈夫、女儿、婆婆"},
+    "A3607": {"name": "家属出生年月", "type": "string", "format": "YYYYMM", "description": "家属出生日期，如：197112"},
+    "A3611": {"name": "家属单位职务", "type": "string", "description": "家属的工作单位及职位职务描述"},
+    "A3627": {"name": "家属政治面貌", "type": "string", "description": "家属政治面貌，如：中共党员、共青团员"}
+  }
+}

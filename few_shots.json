@@ -1,0 +1,17 @@
+[
+  {
+    "id": "1",
+    "question": "研发部有哪些员工？",
+    "sql": "SELECT e.emp_id, e.emp_code, e.emp_name, e.gender, d.dept_name, e.position FROM employees e JOIN departments d ON e.dept_id = d.dept_id WHERE d.dept_name = '研发部'"
+  },
+  {
+    "id": "2",
+    "question": "财务部月薪在15000元以上的女员工有哪些？",
+    "sql": "SELECT e.emp_id, e.emp_code, e.emp_name, e.gender, e.salary FROM employees e JOIN departments d ON e.dept_id = d.dept_id WHERE d.dept_name = '财务部' AND e.salary > 15000 AND e.gender = '女'"
+  },
+  {
+    "id": "3",
+    "question": "研发部的平均薪资是多少？",
+    "sql": "SELECT AVG(e.salary) FROM employees e JOIN departments d ON e.dept_id = d.dept_id WHERE d.dept_name = '研发部'"
+  }
+]
